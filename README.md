@@ -1,5 +1,5 @@
 # Lavandería G1 — Plantilla Base (Taller de Programación II)
-# Este es el trabajo final del grupo 1 para la materia programacion II con el maestro MANUEL ANTONIO TITIN RINCON
+# Este es el trabajo final del grupo 1 para la materia Taller de Programación II con el maestro Manuel Antonio Titín Rincón.
 
  Distribucion del trabajo
 ```text
@@ -13,4 +13,3 @@ lavanderia-g1/
     ├── img/            -> Colocar aquí: lavadoras.jpg, planchado.jpg, portada-video.jpg
     └── video/          -> Colocar aquí: proceso-lavanderia.mp4 (MARCO ANTONIO MORENO BASILIO)
 ```
-
